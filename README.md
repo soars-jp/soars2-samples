@@ -23,7 +23,7 @@ SOARS toolkit ver.2のサンプルプログラム
   - [sample16:オブジェクトの動的追加・削除](src/main/java/jp/soars/tutorials/sample16/)
 - 小野研モジュール
   - [セル空間モジュール](src/main/java/jp/soars/onolab/cell)
-  - [スポット内空間モジュール](src/main/java/jp/soars/onolab/spatial)
+  - [スポット内空間モジュール（連続座標，方位，格子セルの6例）](src/main/java/jp/soars/onolab/spatial/)
 - セルオートマトン
   - [ライフゲーム](src/main/java/jp/soars/ca/gol/)
 - 強化学習
@@ -266,3 +266,9 @@ TSOARSBuilderのメソッド．
   - レイヤとスポットタイプごとにスポットを保持するリストの初期サイズを指定する．
   - レイヤを入力しない場合は，デフォルトレイヤが指定される．
   - レイヤとスポットタイプごとのシミュレーションで作成されるスポット数の最大値の予測値を指定するのがよい．
+
+## 更新履歴
+
+|日付|更新内容|詳細|
+|---|---|---|
+|2026-12-19|スポット内空間の既存例をbasicへ移行し，方位と格子セルの5例を追加|[更新記録](update_history/2026-12-19_spatial-samples/)|
