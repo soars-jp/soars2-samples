@@ -46,7 +46,7 @@
     <dependency>
       <groupId>jp.soars</groupId>
       <artifactId>onolab-spatial-spot-module</artifactId>
-      <version>1.2.0-SNAPSHOT</version>
+      <version>1.2.0</version>
     </dependency>
   </dependencies>
 

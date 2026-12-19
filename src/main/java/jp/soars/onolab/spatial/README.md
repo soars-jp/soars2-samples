@@ -15,12 +15,12 @@
 
 ## 実行準備
 
-Java 11向けにコンパイルします．[pom.xml](../../../../../../../pom.xml) で指定するSOARS Core 2.5.3，セル空間モジュール1.1.2，スポット内空間モジュール1.2.0-SNAPSHOTが必要です．このページの格子セルはスポット内空間モジュールの機能です．別のセル空間モジュールの例は [cell](../cell/) にあります．
+Java 11向けにコンパイルします．[pom.xml](../../../../../../../pom.xml) で指定するSOARS Core 2.5.3，セル空間モジュール1.1.2，スポット内空間モジュール1.2.0が必要です．このページの格子セルはスポット内空間モジュールの機能です．別のセル空間モジュールの例は [cell](../cell/) にあります．
 
-開発版をローカルに導入するには，両リポジトリを同じ親ディレクトリに置き，`soars2-samples` 直下で次を実行します．GitHub Packagesから依存関係を取得する場合は，Mavenの設定でリポジトリID `github` の認証情報を設定してください．
+SOARS Core 2.5.3を利用できる環境で，スポット内空間モジュールの正式版1.2.0をソースからローカルに導入するには，両リポジトリを同じ親ディレクトリに置き，`soars2-samples` 直下で次を実行します．GitHub Packagesから依存関係を取得する場合は，Mavenの設定でリポジトリID `github` の認証情報を設定してください．
 
 ```sh
-mvn -f ../soars2-onolab-modules/pom.xml -pl onolab-spatial-spot-module -am install
+mvn -f ../soars2-onolab-modules/pom.xml -pl onolab-spatial-spot-module -am clean install
 mvn clean verify
 ```
 
